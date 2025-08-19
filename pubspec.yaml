@@ -1,0 +1,59 @@
+name: chatapp
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+7
+
+environment:
+  sdk: ^3.8.0
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  font_awesome_flutter: ^10.8.0
+  google_fonts:
+  intl_phone_field:
+  image_picker:
+  cached_network_image:
+  pinput:
+  webview_flutter: ^4.0.0
+  get:
+  firebase_auth:
+  firebase_core:
+  cloud_firestore:
+  firebase_storage:
+  uuid:
+  intl:
+  file_picker:
+  open_file:
+  video_player:
+  lottie:
+  flutter_chatflow:
+  video_thumbnail: ^0.5.3
+  path_provider:
+  flutter_spinkit:
+  hive:
+  photo_view:
+  dio:
+  permission_handler:
+  mime:
+  path:
+  http:
+  logger:
+  firebase_messaging:
+  googleapis_auth:
+  flutter_local_notifications:
+  share_plus:
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/images/
